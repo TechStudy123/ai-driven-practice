@@ -1,0 +1,11 @@
+[project]
+name = "practice"
+version = "0.1.0"
+description = "第1章の練習"
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]
